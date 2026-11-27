@@ -8,6 +8,7 @@ import triangle
 
 
 class CircleTestCase(unittest.TestCase):
+    """Набор unit-тестов для проверки функций модуля circle (площадь и длина окружности)."""
     def test_area_positive(self):
         self.assertAlmostEqual(circle.area(5), math.pi * 25)
 
@@ -25,6 +26,7 @@ class CircleTestCase(unittest.TestCase):
 
 
 class RectangleTestCase(unittest.TestCase):
+    """Набор unit-тестов для проверки функций модуля rectangle (площадь и периметр прямоугольника)."""
     def test_area_positive(self):
         self.assertEqual(rectangle.area(10, 5), 50)
 
@@ -42,6 +44,7 @@ class RectangleTestCase(unittest.TestCase):
 
 
 class SquareTestCase(unittest.TestCase):
+    """Набор unit-тестов для проверки функций модуля square (площадь и периметр квадрата)."""
     def test_area_positive(self):
         self.assertEqual(square.area(6), 36)
 
@@ -59,6 +62,7 @@ class SquareTestCase(unittest.TestCase):
 
 
 class TriangleTestCase(unittest.TestCase):
+    """Набор unit-тестов для проверки функций модуля triangle (площадь и периметр треугольника)."""
     def test_area_positive(self):
         self.assertEqual(triangle.area(10, 5), 25)
 
