@@ -23,6 +23,10 @@ class CircleTestCase(unittest.TestCase):
 
     def test_perimeter_zero(self):
         self.assertEqual(circle.perimeter(0), 0)
+    def test_area_negative(self):
+        # Негативный тест: радиус не может быть отрицательным
+        with self.assertRaises(ValueError):
+            circle.area(-5)
 
 
 class RectangleTestCase(unittest.TestCase):
@@ -41,6 +45,10 @@ class RectangleTestCase(unittest.TestCase):
 
     def test_perimeter_zero(self):
         self.assertEqual(rectangle.perimeter(0, 0), 0)
+    def test_area_negative(self):
+        # Негативный тест: длина стороны не может быть отрицательной
+        with self.assertRaises(ValueError):
+            rectangle.area(-10, 5)
 
 
 class SquareTestCase(unittest.TestCase):
@@ -59,6 +67,10 @@ class SquareTestCase(unittest.TestCase):
 
     def test_perimeter_zero(self):
         self.assertEqual(square.perimeter(0), 0)
+    def test_area_negative(self):
+        # Негативный тест: сторона квадрата не может быть отрицательной
+        with self.assertRaises(ValueError):
+            square.area(-6)
 
 
 class TriangleTestCase(unittest.TestCase):
@@ -77,6 +89,10 @@ class TriangleTestCase(unittest.TestCase):
 
     def test_perimeter_zero(self):
         self.assertEqual(triangle.perimeter(0, 0, 0), 0)
+    def test_perimeter_negative(self):
+        # Негативный тест: стороны треугольника не могут быть отрицательными
+        with self.assertRaises(ValueError):
+            triangle.perimeter(-3, 4, 5)
 
 
 if __name__ == "__main__":
