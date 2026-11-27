@@ -4,10 +4,12 @@ import rectangle
 import square
 import triangle
 
-pi = 3.141592653589793
 
+circle_area = 50.26548245743669
+circle_area_float = 7.0685834705770345
 big_radius = 1000
-big_radius_sq = 1000000
+big_circle_area = 3141592.653589793
+circle_perim = 25.132741228718345
 
 big_side_a = 100000
 big_side_b = 200000
@@ -19,19 +21,19 @@ big_square_area = 100000000
 
 class CircleTestCase(unittest.TestCase):
     def test_area_normal(self):
-        self.assertAlmostEqual(circle.area(4), pi * 16)
+        self.assertAlmostEqual(circle.area(4), circle_area)
 
     def test_zero_radius(self):
         self.assertEqual(circle.area(0), 0)
 
     def test_float_radius(self):
-        self.assertAlmostEqual(circle.area(1.5), pi * 2.25)
+        self.assertAlmostEqual(circle.area(1.5), circle_area_float)
 
     def test_big_radius(self):
-        self.assertAlmostEqual(circle.area(big_radius), pi * big_radius_sq)
+        self.assertAlmostEqual(circle.area(big_radius), big_circle_area)
 
     def test_perimeter(self):
-        self.assertAlmostEqual(circle.perimeter(4), 2 * pi * 4)
+        self.assertAlmostEqual(circle.perimeter(4), circle_perim)
 
     def test_negative_radius(self):
         with self.assertRaises(ValueError):
