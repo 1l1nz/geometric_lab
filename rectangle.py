@@ -13,6 +13,10 @@ def area(a, b):
        >>> area(3, 5)
        15
     '''
+    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+      raise TypeError("Стороны должны быть числами")
+    if a < 0 or b < 0:
+      raise ValueError("Стороны не могут быть отрицательными")
     return a * b
 
 

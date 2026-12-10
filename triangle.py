@@ -32,4 +32,10 @@ def perimeter(a, b, c):
        >>> perimeter(3, 4, 5)
        12
     '''
+    if not all(isinstance(side, (int, float)) for side in (a, b, c)):
+        raise TypeError("Стороны должны быть числами")
+    if min(a, b, c) <= 0:
+        raise ValueError("Стороны должны быть положительными")
+    if a + b <= c or a + c <= b or b + c <= a:
+        raise ValueError("Из этих сторон нельзя построить треугольник")
     return a + b + c

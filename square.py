@@ -12,6 +12,8 @@ def area(a):
        >>> area(4)
        16
     '''
+    if a < 0:
+      raise ValueError("Сторона не может быть отрицательной")
     return a * a
 
 
@@ -29,4 +31,6 @@ def perimeter(a):
        >>> perimeter(4)
        16
     '''
+    if not isinstance(a, (int, float)):
+      raise TypeError("Сторона должна быть числом")
     return 4 * a

@@ -14,6 +14,8 @@ def area(r):
        >>> area(5)
        78.53981633974483
     '''
+    if r < 0:
+      raise ValueError("Радиус не может быть отрицательным")
     return math.pi * r * r
 
 
